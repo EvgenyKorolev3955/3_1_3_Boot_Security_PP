@@ -29,6 +29,7 @@ public class UserServiceImpl implements UserService {
     @Override
     public Optional<User> findByUsername(String username) {
         return Optional.ofNullable(userRepository.findByUsername(username));
+        System.out.println("qwe");
     }
 
     @Override
