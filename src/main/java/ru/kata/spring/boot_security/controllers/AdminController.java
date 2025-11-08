@@ -11,6 +11,9 @@ import ru.kata.spring.boot_security.services.RoleService;
 import ru.kata.spring.boot_security.services.UserService;
 
 
+/**
+ * Admin controller.
+ */
 @Controller
 @RequestMapping("/admin")
 public class AdminController {
